@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Topics in Linguistics/Second Language Acquisition.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+<segment id='1' features='swales_moves;move_1;making_topic_generalization' state='active'>Since the three last decades, the acquisition of English has been the topic of
+many studies.</segment> <segment id='2' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>One of the issues addressed in previous research concerns the
+acquisition of the English dative alternation. It has received considerable
+attention and extensively investigated during the 1980s, for example (Gass &amp;
+Selinker, 1983; Jarvis &amp; Pavlenko, 2008).</segment> <segment id='3' features='swales_moves;move_1;making_topic_generalization' state='active'>English and Arabic vary not only in the
+syntactic configurations they permit with some verbs classes but also in the
+ordering possibilities they allow for arguments and adjuncts.</segment> <segment id='4' features='swales_moves;move_3;outlining_purpose' state='active'>This paper aims to
+investigate the extent of the influence of these disparities on the acquisition of
+Second Language (L2) learners of English.</segment> <segment id='5' features='swales_moves;move_1;making_topic_generalization' state='active'>The divergence between English and
+the Arabic argument structures is one of the obstacle that face L2 learners.</segment> <segment id='7' features='swales_moves;move_3;outlining_purpose' state='active'>An
+illustration facing L2 learners is the acquisition of structures that are not allowed in their L1, this study intends to investigate how some verb classes are diversely
+utilised in English and the Arabic</segment>. <segment id='6' features='swales_moves;move_3;announcing_present_research' state='active'>This can be seen in the case of the expressing of
+certain verbs like ‘read’ in English and Arabic. English, on one hand, allows ‘read’
+to occur in both the Prepositional Dative (PD) structure and in the Double Object
+Dative (DOD) construction, as exemplified in (1):
+(1) a. Timor read the book to Campbell. (PD)
+b. Timor read Campbell the book. (DOD)
+Arabic, conversely, only allows the PD structure with verbs such as ‘read’, as
+produced in (2a) and the DOD structure is grammatically unacceptable, as
+exemplified in (2b):
+لياس ر َ طال ٌل .a) 2(
+(PD (قرأ القصةَ
+qara-a ŧalal-un alqišat-a li yasser-in
+read Talal-Nom the story-Acc prep Yasser-Gen
+‘Talal read the story to Yasser.’
+(DOD (قرأ طال ٌل ياس ًرا القصةَ .b
+*qara-a ŧalal-un yasser-an alqišat-a
+read Talal-Nom Yasser-Acc the story-Acc
+‘Talal read Yasser the story.’
+These illustrations provide an example of the difficulties which may face L2
+Arab learners of English acquiring structures are not allowed in their L1 namely
+the acquisition of verbs like ‘read’ with the DOD structure, as exemplified in (1b).</segment>    </body>
+</document>

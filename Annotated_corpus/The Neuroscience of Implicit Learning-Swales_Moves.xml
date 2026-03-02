@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Language Learning/The Neuroscience of Implicit Learning.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+<segment id='1' features='swales_moves;move_1;making_topic_generalization' state='active'>Implicit learning (IL)1 refers to the process of learning without intention, and
+even without awareness of what has been learned. It is regarded as a basic form
+of learning that makes a major contribution to the acquisition of many motor,
+perceptual, and cognitive skills, not least the ability to speak a first or second
+language.</segment> <segment id='2' features='swales_moves;move_3;outlining_purpose' state='active'>The focus here will be on IL of structural regularities. Can structurespecific activity be detected in the brain during IL tasks? If so, do the brain
+regions involved vary according to the nature of the regularities to be learned or the domain in which they are instantiated? Do the results of imaging studies
+tie in with what is known about IL after various types of brain damage?</segment> <segment id='10' features='swales_moves;move_3;outlining_purpose' state='active'>As in
+neuroscience more generally the ultimate aim is to understand how and where
+specific computational functions are carried out in the brain. By studying the
+brain correlates of IL of structural regularities of different types and in different
+tasks perhaps we can approach a true science of learning.</segment>
+<segment id='4' features='swales_moves;move_1;making_topic_generalization' state='active'>Of course, studying IL of real-world skills is immensely challenging, not
+only because of the time scales over which it occurs, but also because of the
+difficulty of being able to isolate learning of specific structural regularities from
+other features of the input, being able to prove that structural generalizations
+have been learned (for which a perfect record of inputs and outputs is necessary),
+and being able to prove that any learning is not affected by the participants’ prior
+knowledge. Hence a number of laboratory IL paradigms have been developed
+that provide convenient vehicles for studying the acquisition of pure structural
+regularities in artificial systems. This review will focus on three such paradigms:
+artificial grammar learning (AGL), sequence learning, and statistical learning.
+Typically they involve short training periods of between 2 and 20 minutes
+(though some AGL studies have trained participants over days), the stimuli are
+devoid of any meaning, the underlying structural regularities are unlike any
+that the participants are likely to have encountered before, are generally unlike
+those found in natural domains like language, and the stimuli are stripped of all
+the other cues to structure that might occur in real-world learning situations.
+Such tasks have certainly proved extremely useful in establishing that there
+is such a thing as IL, in exploring its potential limits, individual differences
+and interactions with other learning processes. They also provide convenient
+vehicles for examining the brain systems involved in IL, either through brain
+imaging, brain stimulation, or the study of brain damaged patients. But do they
+have anything to do with natural language, or with natural language learning?</segment>
+<segment id='11' features='swales_moves;move_3;outlining_purpose' state='active'>This review aims to provide a synthesis of neuroscientific research on IL in
+order to gauge our progress in achieving an understanding of where, and ideally
+how, IL, in the sense defined above, happens in the brain, and how it relates to
+natural language processing and learning.</segment>
+<segment id='5' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>Coincidentally, Batterink, Paller, and Reber (2019) have recently published
+a review of a sim</segment>ilar literature.</segment> <segment id='6' features='swales_moves;move_3;announcing_present_research' state='active'>The present work presents a more detai<segment id='3' features='swales_moves;move_3;outlining_purpose' state='active' parent='6'>led
+evaluation of the evidence in order to expose inconsistencies between studies,
+a greater emphasis on triangulation, or in many cases lack of, across different
+methodologies, a closer consideration of whether studies convincingly tap into
+implicit learning and knowledge, and the implications of all of these for a
+functional interpretation of the results.
+This article is not a meta-analysis of studies in the field, nor will it advance a
+particular theoretical perspective, or systematically lay out an agenda for future
+research (though indications of outstanding questions and possible avenues for
+research emerge along the way)</segment>. <segment id='8' features='swales_moves;move_3;outlining_purpose' state='active'>Rather it is an attempt to lay out the state of
+the art in the field for the nonspecialist, hoping to highlight, if nothing else,
+the complexities and inconsistencies in the evidence base, how these might be
+related to methodological variations, and to emphasize the problems inherent
+in making generalizations about localization of brain function on the basis of
+the evidence reviewed.</segment> <segment id='9' features='swales_moves;move_3;indicating_the_structure_of_research' state='active'>With a view to the latter, the following section briefly
+<segment id='7' features='swales_moves;move_3;indicating_the_structure_of_research' state='active'>lays out some of the ongoing debates over the function of core brain regions in
+relation to language processing and nonimplicit learning of natural languagelike systems.</segment>
+</segment>    </body>
+</document>

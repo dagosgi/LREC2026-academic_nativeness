@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Language Documentation and Conservation/Character-based recurrent neural networks for morphological relational reasoning.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+<segment id='1' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>Analogical reasoning is an important part of human cognition (Gentner et al. 2001).</segment> <segment id='2' features='swales_moves;move_1;making_topic_generalization' state='active'>Resolving analogies by mapping unknown data points
+to known analogous examples allows us to draw conclusions about
+the previously unseen data points. This is closely related to zero-shot
+and one-shot learning: strategies that are useful when training data
+is very limited, such as when explicit labels may not be available, or
+only sparsely available.</segment> <segment id='3' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>In linguistics, analogies have been studied extensively, e.g. phonetic analogies (Yvon 1997) and semantic analogies
+(Mikolov et al. 2013a).</segment> <segment id='4' features='swales_moves;move_1;making_topic_generalization' state='active'>In general, an analogy is defined as a quadruple
+of objects A, B, C, and D having the analogical relation: A is to B as C
+is to D, and the problem is to predict D given A, B, and C.</segment> <segment id='5' features='swales_moves;move_3;announcing_present_research' state='active'>In this work,
+we study morphological analogies where A, B, C, and D are words.
+The pair (A, B) represents a demo relation representing some morphological transformation between two word forms, and the problem is
+to transform the query word C from the source form to the target form
+as specified by the demo relation.</segment> <segment id='6' features='swales_moves;move_3;outlining_purpose' state='active'>The task may be illustrated with a
+simple example: see is to sees as eat is to what?</segment>
+<segment id='7' features='swales_moves;move_1;making_topic_generalization' state='active'>A good solver for morphological analogies can be of practical help
+as writing aids for authors, suggesting synonyms in a form specified
+by examples rather than using explicitly specified forms. Furthermore,
+models that can generate words with correct inflection are important
+building blocks for many tasks within natural language processing.</segment>
+<segment id='9' features='swales_moves;move_3;outlining_purpose' state='active'>Studying how systems can learn the right abstraction to generate inflected words using limited supervision, can help us learn how to create systems for more complex language generation tasks, such as machine translation, automatic summarization, and dialogue systems.</segment>
+<segment id='10' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>Previous work has tackled the problem of predicting the target
+form by identifying the string transformation (insertions, deletions, or
+replacements of characters) in the demo relation, and then trying to
+apply the same transformation to C (Lepage 1998). For instance, this
+algorithm correctly solves the example given above, since it just needs
+to add an s to the query word.</segment>
+<segment id='11' features='swales_moves;moves_2;indicating_a_gap' state='active'>However, such solutions are brittle, as they are unable to abstract
+away from the raw strings, failing when the given relation is realized
+differently in A and B than in C and D. On a basic level, the model
+needs to take into account phonological processes such as umlaut and vowel harmony, as well as orthographic quirks such as the rule in English that turns y into ie in certain contexts. Furthermore, an even more
+challenging problem is that the model will need to take into account
+that words belong to groups whose inflectional patterns are different –
+morphological paradigms. In all these cases, to be successful, a solution
+needs to abstract away from the raw character-based representation
+to a higher level representation of the relations.</segment>
+<segment id='15' features='swales_moves;move_3;outlining_purpose' state='active'>In this work, we propose a supervised machine learning approach
+to the problem of predicting the target word in a morphological analogy.</segment> <segment id='16' features='swales_moves;move_3;announcing_present_research' state='active'>The model is based on character-level recurrent neural networks
+(RNNs), which have recently seen much success in a number of morphological prediction tasks (Faruqui et al. 2016; Kann and Schütze
+2016). This model is able to go beyond the simple string substitutions
+handled by previous approaches: it picks up contextual string transformations including orthograpic and phonological rules, and is able
+to generalize between inflection paradigms.</segment>
+<segment id='8' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>Machine learning approaches, including character-based RNNs,
+have been successfully applied in several types of prediction problems in morphology, including lemmatization, inflection and reinflection (see Section 2.2).</segment> <segment id='17' features='swales_moves;moves_2;continuing_a_tradition' state='active'>However, those tasks have either been more
+restricted than ours (e.g. lemmatization), or relied on an explicit enumeration of morphological features, which may not be available in all
+cases.</segment> <segment id='18' features='swales_moves;move_3;announcing_principal_findings' state='active'>In contrast, our model is a completely feature-free approach to
+generating inflected forms, which can predict any form in a morphological paradigm.
+The fact that our model does not rely on explicit features makes
+it applicable in scenarios with under-resourced languages where such
+annotations may not be available. However, since the model is trained
+using a weaker signal than in the traditional feature-based scenario,
+it needs to learn a latent representation from the analogies that play
+the same role as the morphological features otherwise would, making
+the task more challenging.</segment>    </body>
+</document>

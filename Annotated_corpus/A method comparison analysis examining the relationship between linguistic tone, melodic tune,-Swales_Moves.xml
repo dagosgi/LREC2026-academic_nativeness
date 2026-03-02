@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Language Documentation and Conservation/A method comparison analysis examining the relationship between linguistic tone, melodic tune,.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+1. <segment id='1' features='swales_moves;move_1;claiming_centrality' state='active'>Introduction1 Linguistic tones play an important role in expressing both grammatical and lexical meaning in tone languages. A small change in the tone (i.e., pitch
+or fundamental frequency) of a word can result in an entirely different meaning.</segment> <segment id='2' features='swales_moves;move_1;making_topic_generalization' state='active'>A
+logical question for those who document tone languages is whether or not singers
+preserve linguistic tone when singing, and if so, to what degree?</segment>
+<segment id='4' features='swales_moves;move_3;outlining_purpose' state='active'>The purpose of this article is to examine the interrelationship between linguistic
+tone and melodic tune by comparing spoken, sung and played performances of two
+popular children’s songs in Chicahuaxtla Triqui.2</segment> <segment id='5' features='swales_moves;move_3;announcing_present_research' state='active'>In this study, three different experiments were carried out in order to determine the correspondence between linguistic
+tone and melodic tune. In the first experiment, I adopt procedures used by List (1961),
+Richards (1972), Chan (1987), Agawu (1988), and Ketkaew &amp; Pittayaporn (2014)
+to compare the direction of movement of note transitions in musical scores to pitch
+transitions in speech performances of the songs. For this portion of the study, linguistic tone and musical note transitions were examined across successive syllables
+and were coded as ascending, descending, or level.3 I refer to the methods like those
+used in the first experiment as directionality comparison studies. In addition to calculating percentages of agreement, as has been done with many previous tone-tune
+studies, I also carry out a correlational analysis not only to determine the strength
+of the relationship between linguistic tone and musical note transitions, but also to
+ascertain the degree to which the findings observed may be due to chance (i.e., pvalues). In this article, the term “musical notes” is used to refer to the pitch of the
+sound and not as a measure of relative duration or rhythm</segment>. <segment id='8' features='swales_moves;move_3;announcing_present_research' state='active'>Following McPherson,
+Ryan, &amp; Hall (2017:9), while questions of time signatures are important rhythmic
+and metrical aspects of tonal text-setting, they are not the main focus of this article.
+As per Schellenberg (2009:139), this is not meant to deny the importance of rhythm
+or duration; however, the division is made only for the simplification of analysis.</segment> <segment id='10' features='swales_moves;move_3;outlining_purpose' state='active'>I
+do address briefly, however, in §5.3 below, the relationship between positions of metrical prominence (i.e., beats) in the songs in relation linguistically salient, stressed, or
+accented syllables in the spoken versions of the song text.
+The second and third experiments use fundamental frequency measurements for
+three separate performance types: spoken, sung, and played performances</segment>. <segment id='12' features='swales_moves;move_3;announcing_present_research' state='active'>I obtained instrumental recordings of the songs in order to accomplish two goals. First,
+I wanted to determine whether or not Chicahuaxtla Triqui melodies are played in accordance with a Western musical tradition (something we did not know beforehand),
+and second, to see if the sung performances have an underlying melody that is not
+adequately represented by the pitches in the instrumental renditions of the songs as
+has been reported on in other tone-tune studies by Morey (2010; 2014), Lissoir &amp;
+Demolin (2015), Proto (2016), Morton (1976), and Tanese-Ito (1988). (For more
+information, see §7 below). Using average F0 measurements, a correlational analysis
+is carried out in the second experiment in order to see which variable, average Hz
+measurements in the spoken or played performances, most related to the pitch tracings in the sung performances of the songs. In the third experiment, pitch transition
+differentials were calculated by subtracting the average Hz value of the nucleus of
+one syllable from that of the previous syllable. Pitch transition differentials measure
+the degree of change in the average pitch values across successive syllables in all three
+performance types. Positive differentials indicate a rise in the F0 whereas negative
+values indicate a lowering. Pitch transition differentials for all three versions of the
+songs were submitted to a correlational analysis. Multiple regression analyses were
+carried out in the second and third experiments in order to determine which of the
+independent variables best relates to the pitch tracings in sung performances of the
+songs</segment>. <segment id='17' features='swales_moves;move_3;outlining_purpose' state='active'>The purpose of including three different experiments is to provide preliminary
+evidence as to the most appropriate method of analysis in tone-tune studies and to
+determine whether or not these three methods of experimental analysis can be used
+interchangeably without affecting the outcome or conclusions.</segment>
+<segment id='18' features='swales_moves;move_3;indicating_the_structure_of_research' state='active'>This article ends with a discussion of the benefits of documenting songs in tone
+languages for linguists in addition to the advantages that teaching music has for children of indigenous language communities</segment>.
+
+
+    </body>
+</document>

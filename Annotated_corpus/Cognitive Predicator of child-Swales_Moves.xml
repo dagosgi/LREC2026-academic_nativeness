@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Language Learning/Cognitive Predicator of child.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+<segment id='1' features='swales_moves;move_1;claiming_centrality' state='active'>Recent studies investigating language acquisition and processing in children
+have highlighted the roles of cognitive individual differences.</segment> <segment id='2' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>With specific reference to long-term learning, two main strands of research have emerged. The
+first strand has considered declarative and procedural learning ability as behavioral correlates of declarative and procedural long-term memory (for a metaanalysis of these associations, see Hamrick, Lum, &amp; Ullman, 2018). The second strand has focused on differences in implicit statistical learning, broadly
+characterized as the largely implicit1 ability to track and learn co-occurrence
+patterns from repeated exposure to sensory input in different modalities
+(Perruchet &amp; Pachton, 2006; for reviews, see Kidd, Donnelly, &amp; Christiansen,
+2018, and Williams, 2020).</segment> <segment id='3' features='swales_moves;move_3;outlining_purpose' state='active'>The present study mainly considered the relationship between child second language (L2) learning and cognitive individual differences from the perspective of the declarative/procedural model of learning
+and memory, but relevant child studies within the implicit statistical learning
+framework were also considered in the literature review and in the discussion.</segment>    </body>
+</document>

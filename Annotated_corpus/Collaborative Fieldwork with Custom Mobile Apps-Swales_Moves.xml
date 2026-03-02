@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <header>
+    <textfile>Language Documentation and Conservation/Collaborative Fieldwork with Custom Mobile Apps.txt</textfile>
+    <lang>english</lang>
+  </header>
+    <body>
+1. Introduction1 <segment id='1' features='swales_moves;move_1;making_topic_generalization' state='active'>Mobile apps have the potential to support collaboration in the task 
+of documenting and conserving endangered languages, even in places where network 
+connectivity is limited or nonexistent. Apps can support diverse tasks: collecting 
+metadata, recording linguistic performances, eliciting responses to prompts, tracking documentary workflows, and so forth. In particular, the touch-screen interface is 
+helpful for crafting tools that support diverse forms of collaboration.</segment>
+<segment id='3' features='swales_moves;moves_2;continuing_a_tradition' state='active'>There is scarcely need to elaborate on the utility of mobile apps, but what of 
+their potential for supporting fieldwork?</segment> <segment id='2' features='swales_moves;move_1;reviewing_items_of_previous_research' state='active'>One approach is for a user to download 
+and operate a language app autonomously and undertake remote language work. 
+This is a form of crowdsourcing (Malone et al. 2010).</segment> <segment id='4' features='swales_moves;moves_2;question_raising' state='active'>However, we are concerned 
+not with anonymous crowds but rather small-scale personalised interactions with 
+local participants in remote locations.</segment> <segment id='5' features='swales_moves;moves_2;indicating_a_gap' state='active'>There are no off-the-shelf solutions and little 
+market for product-like solutions.</segment> <segment id='6' features='swales_moves;move_3;outlining_purpose' state='active'>Instead, we propose a new form of practice that 
+integrates purpose-made tools with new tool-using interactions.</segment> <segment id='7' features='swales_moves;move_3;announcing_present_research' state='active'>Designing and deploying apps for remote indigenous communities presents 
+unique challenges. Aside from the logistical factors, we must deal with the fact that 
+technology designs are usually based on assumptions shaped by mainstream audiences. There is a need to establish design ideas and processes leading to tools and 
+artefacts that make sense for local people and, ultimately, will contribute towards 
+the agendas and aspirations of local people.</segment>
+<segment id='10' features='swales_moves;move_3;announcing_principal_findings' state='active'>We report on our work to design and deploy knowledge preservation apps, with 
+remote communities in Australia’s far north. We describe a collection of bespoke 
+apps intended to support collaborative knowledge work with members of the local 
+community, and a documentary activity to elicit speech data and speaker judgements. We discuss our evolving understanding of this situated interaction design 
+activity, where fieldworkers, technologists, and community members each have a 
+vital role to play.</segment>
+<segment id='11' features='swales_moves;move_3;indicating_the_structure_of_research' state='active'>This paper is organised as follows. We begin by reviewing previous work to develop technologies to support collaborative language documentation (§2). Then we 
+describe the situation in the far north of Australia where our language work takes 
+place (§3), and establish a grounding for technology/activity design (§4). The following two sections describe the hardware and software components of our ‘BushPi’ solution (§5, 6). We offer a discussion with a focus on the prospects and requirements 
+of replicating this work elsewhere (§7), and conclude by highlighting the need for 
+further work on interdisciplinary collaborations (§8)</segment>    </body>
+</document>
